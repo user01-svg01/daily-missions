@@ -1,4 +1,4 @@
-const misi = ["Stretching 10 Min", "Pull-Ups 10x5", "Jogging 2,5 Km", "Push Ups 20x5", "Martial Arts Training 30 Min"];
+const misi = ["Stretching 10 Min", "Pull-Ups 10x5", "Jogging 2,5 Km", "Push Ups 20x5", "Martial Arts Training 30 Min", "Completing min. 3 School Exercise", "Swiming 1 Hour", "Basketball 45 Min"];
 
 //data disimpan per tanggal, jadi besok mulai kosong lagi
 const kunci = "misi-" + new Date().toDateString();

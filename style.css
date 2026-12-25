@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #14191b;
+    color: #f1f1f1;
+}
+
+.bar {
+    height: 12px;
+    background: #2c3639;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+#isi-bar {
+    height: 100%;
+    width: 0;
+    background: #f5b82e;
+    transition: width 0.4s;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #232b2e;
+    border-radius: 12px;
+    cursor: pointer;
+}
+label:hover {background: #2c3639;}
+
+input {
+width: 20px;
+height: 20px;
+accent-color: #f5b82e;
+}
+
+/* misi yang sudah dicentang */
+label:has(input:checked) {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
